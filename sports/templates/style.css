@@ -1,0 +1,86 @@
+/* Жалпы стилдер */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('basketball-bg.jpg');
+    background-size: cover;
+    padding: 20px 50px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.hero-content {
+    margin-top: 100px;
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.orange-text {
+    color: #ff6600;
+}
+
+.cta-button {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* Блоктор (Features) */
+.features {
+    display: flex;
+}
+
+.feature-box {
+    flex: 1;
+    padding: 40px;
+}
+
+.black { background-color: #111; }
+.orange { background-color: #ff6600; }
+
+/* Биз жөнүндө (About) */
+.about {
+    display: flex;
+    padding: 50px;
+    gap: 50px;
+}
+
+.about-stats {
+    flex: 1;
+    border-left: 5px solid #ff6600;
+    padding-left: 20px;
+}
